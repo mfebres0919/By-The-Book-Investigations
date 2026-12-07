@@ -134,8 +134,8 @@ Source: `documentation/client-brief/website-proposal-final-2026-10-20.pdf` (read
 | Home | First impression: who they are, what they do, clear next steps | `/` |
 | About | The firm, its expertise, what builds trust | `about/` |
 | Services | Service cards covering everything offered. **Each service links to its own detail page** (included at no extra charge). | `services/` and `services/<service-name>/` |
-| The Investigation Capacity | Dedicated landing page for this service, with **Calendly booking built in** (Calendly's own follow-up emails included) | `investigation-capacity/` |
-| Contact | **Changed 2026-11-24 (Miguelle): a hero and ONE contact form** for general questions or questions about her services, sent through Netlify Forms (connected on Netlify's side). The proposal's two tabbed forms are dropped. She gets an email for every submission. | `contact/` |
+| ~~The Investigation Capacity~~ | **Dropped 2026-12-07 (Marquita):** the retainer is covered on the Services page and booking lives on the Contact page. In its place, the menu has a "Readiness Assessment" tab linking to her live assessment (https://assessment.clearinvestigation.com). Never built. | ~~`investigation-capacity/`~~ |
+| Contact | **Changed 2026-12-07 (Marquita): her copy, her contact details (email as a mailto) and her Calendly "Needs Assessment Call" shown on the page, so visitors book in one step.** The contact form is gone (visitors were entering their details twice). Before that (2026-11-24): a hero and one Netlify contact form. | `contact/` |
 
 - **Not included:** an automatic reply to the person who submits the contact form (optional extra, $80). A client portal (on hold; a separate phase and quote).
 - **No blog or articles are in scope.** The current site has about 48 posts, so every one needs a redirect or retire decision (Section 4 and Section 9).
@@ -185,7 +185,7 @@ This is a first look, not the full audit that handbook Section 18 requires.
 | `css/contact.css` | Contact page only. The page loads `global.css` + `contact.css`. |
 | `about/index.html` | The About page: all eight sections built (hero to 08 Let's talk), awaiting review. Copy from `Homepage and About Us.docx`, second half. |
 | `css/about.css` | About page only. The page loads `global.css` + `about.css`. |
-| `privacy-policy/index.html` | The Privacy Policy page: her current site's policy word for word (built, awaiting her answer: keep or replace). |
+| `privacy-policy/index.html` | The Privacy Policy page: her revised policy word for word (`documentation/client-brief/By-the-Book — Privacy Policy (Revised).docx`, received 2026-12-07). |
 | `css/privacy.css` | Privacy Policy page only. |
 | `documentation/integrations.md` | Every outside service the site sends data to (the contact form → Netlify Forms), with the before-launch steps. |
 | `css/services.css` | Services page only, one block per section. The page loads `global.css` + `services.css`, not `styles.css`. |
@@ -212,7 +212,7 @@ This is a first look, not the full audit that handbook Section 18 requires.
 | `images/headshots/headshot-name-needed-m` (.jpg) | 600×800 | 23 KB / 48 KB | Mobile size |
 | `images/headshots/giovanni-pasquale-headshot` (.jpg) | 1000×916 | 103 KB / 153 KB | Source "Gio Headshot (2).jpg"; full name taken from the live About page |
 | `images/headshots/giovanni-pasquale-headshot-m` (.jpg) | 600×550 | 46 KB / 62 KB | Mobile size |
-| `images/headshots/*-headshot-sq` (.jpg + .webp) | 480×480 (Haya 200×200) | small | Square team crops for the About page (2026-11-25): Giovanni Pasquale, Yeo Ju Choi (source "YJC headshot.jpg", moved to `documentation/source-images/`), Haya Abusway |
+| `images/headshots/*-headshot-sq` (.jpg + .webp) | 480×480 | 13–32 KB | Square team crops for the About page. **Replaced 2026-12-07** with the new headshots Marquita sent (all three on the same grey backdrop; originals 1122×1402 in `documentation/source-images/team-2026-12-07/`, cropped square from 70px down). |
 | `images/headshots/haya-abusway-headshot` (.jpg) | 200×200 | 3 KB / 5 KB | Source is only 200×200 and slightly tilted. Usable only as a small thumbnail. |
 
 - Logos stay PNG with a WebP copy, not JPG, because JPG has no transparency and would put a white box behind them.
@@ -257,6 +257,8 @@ The signed agreement (`By-the-Book-Website-Development-Agreement.docx` in `~/Dow
 Project-specific exceptions to the handbook: none.
 
 ## 7. Current state and next steps
+
+**Update 2026-12-07:** every page is built (Home, Services, About, Contact, Privacy Policy). The Investigation Capacity page was dropped (Section 3a), so nothing is left to build. The rest of this section is from 2026-11-25 and partly out of date: the change log is newer.
 
 **State at the end of 2026-11-25 (where to pick up).** This section was rewritten on that date; it replaces the older summary. The change log (Section 10) has the detail of every change; where it differs from this summary, the change log is newer.
 
@@ -338,8 +340,19 @@ From the proposal (Section 3a) and the header: **Services** (and its detail page
 
 ## 8. To raise with Marquita
 
+**Round 2 revisions: to raise with Marquita (added 2026-12-07)**
+Points from her round 2 changes. Nothing was changed on the site for these; her wording was kept as she wrote it.
+1. **Privacy Policy, analytics and cookies.** *Checked her live Squarespace site 2026-12-07 (six pages, page source only):* every page loads **HubSpot tracking** (portal 243084810), **Hotjar** (site 3910836; its comment says it was set up for coursecorrectionconsulting.com), the **LinkedIn Insight Tag** (partner 5750956) and **Google Tag Manager** (GTM-TXFFLFMJ, whose container has no tags in it, so no Google Analytics runs). Also Squarespace's own cookies, reCAPTCHA on the contact form, Acuity on /schedulecall and Adobe Fonts. Squarespace's cookie banner is **off**. The new site has **none of these**; only the Calendly frame on Contact sets cookies (on calendly.com). Ask: does she use HubSpot, LinkedIn ads or Hotjar, and want any carried over? If yes, they go back in and a cookie banner should be considered. If no, the policy's cookie sentence should only mention Calendly (and analytics if added).
+   Original note: Her revised policy says the site uses analytics and cookies ("standard website analytics", "This website uses cookies…"). The site has neither yet: Google Analytics (GA4) is not installed. That is fine if GA4 is added at launch; otherwise the policy describes something the site doesn't do. Ask: should GA4 go in at launch?
+2. ~~Two email addresses.~~ **No longer applies (2026-12-07):** the contact form was removed, so admin@ isn't used anywhere on the site. hello@ is the only address shown.
+3. **Sentence fragment in the Privacy Policy.** Her opening paragraph has "For example, when you submit our contact form." as a sentence on its own. Kept as written; suggest joining it to the sentence before ("…collected through the site, for example when you submit our contact form.").
+4. **Where to use the white logos** (Miguelle to decide or ask): nothing on the site has a dark background behind a logo yet (header and footer are white, the INVEXTRA logo sits on a white card).
+5. **Privacy Policy still mentions the contact form.** Her opening paragraph says the policy covers information collected "when you submit our contact form", and "Information We Collect" describes what "you provide" when you contact us. The site no longer has a form: bookings go through Calendly (its own privacy policy and cookies). Ask whether she wants to update the policy, for example to mention booking through Calendly.
+6. **"Matter" in her Contact copy.** Her new hero says "a single high-stakes matter". Her round-two rule was "case", not "matter", for investigations. Kept as she wrote it; ask whether to change it to "case".
+7. **Calendly's cookie notice.** Calendly shows its own cookie banner inside the booking calendar. It can be switched off (Calendly setting `hide_gdpr_banner`), but whether to show it is her legal call. Left on.
+
 **About page: to raise with Marquita (added 2026-11-25)**
-1. **The team on the site.** Miguelle added Haya Abusway, Yeo Ju Choi and Giovanni Pasquale (photos she sent) under "Who is behind the work". It is not in her copy: **does she want the team shown at all?** If yes: confirm the names and spellings (taken from her current About page), whether she wants roles shown (none are shown; she never gave them), and send a larger photo of Haya (hers is only 200 x 200 pixels).
+1. ~~The team on the site.~~ **Settled 2026-12-07: show all three, with titles, and new photos (see change log).** Miguelle added Haya Abusway, Yeo Ju Choi and Giovanni Pasquale (photos she sent) under "Who is behind the work". It is not in her copy: **does she want the team shown at all?** If yes: confirm the names and spellings (taken from her current About page), whether she wants roles shown (none are shown; she never gave them), and send a larger photo of Haya (hers is only 200 x 200 pixels).
 2. **"The team"** heading over those photos is ours.
 3. **The founder story** (About section 02): her own checklist asks her to confirm the anonymized story is fine to publish.
 
@@ -371,10 +384,10 @@ From the proposal (Section 3a) and the header: **Services** (and its detail page
 7. **Closing call to action:** the fire wording appears in two neighbouring sections; confirm "30 minutes" and the button wording ("Schedule a Conversation" or her current "Get Your Investigation Strategy Audit").
 
 **Follow-ups on images**
-3. A larger copy of the **Haya Abusway** headshot. The one sent is 200×200.
+3. ~~A larger copy of the Haya Abusway headshot.~~ Received 2026-12-07.
 4. The two photos listed in her questionnaire that did not arrive: `Professional_Photo_5` and `YJC_headshot` (probably Yeo Ju Choi).
 5. Who is in `Headshot.png`, and each team member's name as it should appear, title and bio.
-6. A **light (white or reversed) version of both logos** for dark backgrounds. The ones supplied are dark and vanish on navy or burgundy. An SVG of each logo would be ideal.
+6. ~~Light versions of both logos.~~ **Received 2026-12-07** (white SVGs; now `images/brand/by-the-book-logo-white.svg` and `invextra-logo-white.svg`). Not placed on the site yet. Original request: a **light (white or reversed) version of both logos** for dark backgrounds. The ones supplied are dark and vanish on navy or burgundy. An SVG of each logo would be ideal.
 7. A clean square INVEXTRA icon, if the icon is to be used on the site.
 
 **Other open questions**
@@ -402,7 +415,8 @@ From the proposal (Section 3a) and the header: **Services** (and its detail page
 - **Where "Schedule a Conversation" goes.** It points at `contact/` for now. It could instead open the consultation tab of the contact form, or Calendly.
 - ~~The INVEXTRA waitlist address.~~ **Settled 2026-11-18: the button goes to `https://invextra.ai/`.** Her questionnaire says so in her own words ("Join the INVEXTRA Waitlist" (routes to invextra.ai)). Do not ask her again.
 - **Contact details in the phone menu:** (888) 397-6352, hello@bythebookinvestigations.com, and 2591 Dallas Parkway, Suite 300, Frisco, TX 75034. Copied from her current site; confirm they are current and that she wants the street address shown.
-- **INVEXTRA launch timing.** Her build note says to confirm it before publishing. The site says "Early 2027" everywhere (Miguelle's decision); her Services copy says "January 2027".
+- ~~INVEXTRA launch timing.~~ **Settled 2026-12-07: "Early 2027" everywhere** (Miguelle). Never "January 2027", even though her Services and About copy say so. Do not ask her again.
+- ~~Which inbox gets the form emails.~~ **Settled 2026-12-07: admin@bythebookinvestigations.com** (set in Netlify when the site moves there; `documentation/integrations.md`).
 - **Contact form wording.** The note about confidential details ("Please keep it general…"), the labels, the "For a general question…" line, the error messages and the thank-you message are ours, not hers: ask her to review. Also confirm which inbox gets the form emails and who owns the Netlify account (`documentation/integrations.md`).
 - **Contact page copy.** None in her documents. The Contact hero uses her own Services section 06 wording (heading + two paragraphs). Her live Contact page copy ("let's work together!") is older and in a different voice, so it was not reused. Ask whether she wants her own Contact copy.
 - Whether `IMG_1708.MOV` (in `documentation/source-images/`) belongs in this project.
@@ -411,6 +425,50 @@ From the proposal (Section 3a) and the header: **Services** (and its detail page
 ## 10. Change log
 
 Newest first. One entry per working session or per significant change: what changed, which files, and anything left unverified.
+
+### 2026-12-07: menu shortened, Contact is the button; legal disclaimer in the footer
+- **Menu on all five pages** (her round 2 list): Services · CLEAR Framework · Readiness Assessment · About · **Contact** (burgundy button). "CLEAR By-the-Book™ Investigation Framework" is now "CLEAR Framework" in the menu only (the footer and page copy keep the full name). The separate "Schedule a Conversation" button is gone from the header; Contact took its place and style (`.site-nav__cta`), with `aria-current="page"` on the Contact page. The "Schedule a Conversation" buttons inside the pages are unchanged. "Readiness Assessment" was already there (added earlier today).
+- **Footer disclaimer** on all five pages, her wording word for word, in a new `.site-footer__legal` band (small print, 0.875rem, under a hairline) just above the copyright bar. Styles in `css/global.css`.
+- Screenshots: header at 992 and 1440px (one line, room to spare), footer at 1440 and 390px.
+- **Her checklist had both "contact form emails go to admin@" and "remove the contact form".** The form is removed, so the admin@ instruction no longer applies; nothing on the site uses admin@ (Section 8, round 2, point 2; `documentation/integrations.md`).
+
+### 2026-12-07: Contact page: her copy, Calendly on the page, form removed
+- **Why (Marquita):** visitors typed their name, email and message in our form and then again in Calendly. Now they book in one step on the Contact page.
+- `contact/index.html`: hero is her new copy word for word (h1 "Start with a conversation." and her first two paragraphs); the navy contact card stays, with hello@ as a mailto (her request). New section 02 `#book`: her line split into heading "It all starts with a needs assessment call." and "Pick a time below and let's talk.", her "Every inquiry is handled with discretion." in the lock-icon note, then her Calendly "Needs Assessment Call" (`utm_source=chatgpt.com` left off her link), then "Prefer to email? Write to us at hello@…" (ours). The old form, honeypot, topic choices and thank-you message are gone. The header button on this page now jumps to `#book`. Meta and social descriptions updated.
+- New `javascript/contact.js`: adds the Calendly frame only after the page has loaded and the section is near the screen (heavy-embed rule), resizes it from Calendly's height messages, and sends a GA4 `generate_lead` when someone books (once GA4 exists). Fallback: "Loading available times…" and a direct link, which is all that shows without JavaScript. `global.js` part 10 (the form script) removed.
+- `css/contact.css`: form styles replaced with `.booking__*`. The calendar box loses its outline once loaded (Calendly draws its own card).
+- `documentation/integrations.md`: Netlify Forms replaced by a Calendly section; admin@ is no longer used by the site.
+- Checked in headless Chrome: page at 1440, 390 and 320px (no sideways scroll); the calendar loads and shows her event (December 2026 dates) at 1280px. Calendly framing is allowed (`x-frame-options: ALLOWALL`). **Not checked:** a real test booking, the calendar on a real phone, the height resize in a real browser.
+- New questions for Marquita in Section 8 (round 2, points 5 to 7): the Privacy Policy still mentions a contact form, "matter" vs "case" in her copy, Calendly's cookie banner.
+
+### 2026-12-07: white logos added; Investigation Capacity dropped; Readiness Assessment tab; footer links
+- **White logos** (Marquita): `images/brand/by-the-book-logo-white.svg` (31 KB, slimmed from her 139 KB file: its "gradients" were solid white, so each shape is now a plain white path; checked side by side on navy, same look) and `images/brand/invextra-logo-white.svg` (13 KB, cleaned up). Originals in `documentation/source-images/logos-2026-12-07/` (git-ignored). The backup PNGs she mentioned were not in Downloads; not needed while the SVGs work. **Not used on any page yet** (see Section 8, round 2 point 4).
+- **Investigation Capacity page dropped** (Marquita): the retainer is covered on Services and booking is on Contact. The page was never built and was not in the menu, so no page or link had to be removed. Section 3a updated. The Calendly question is gone with it.
+- **"Readiness Assessment" added to the main menu on all five pages**, after the CLEAR framework link, going to https://assessment.clearinvestigation.com in a new tab (hidden text: "the free Investigation Readiness Assessment, opens in a new tab"). Her name for it is "Investigation Readiness Assessment"; shortened so the menu stays on one line. Screenshots at 992, 1100, 1199, 1200 and 1440px: fits on one line at all of them.
+- **Homepage footer:** "Investigation Capacity Retainer" and "Single-Case Investigation" now go to `services/#retainer` and `services/#single-case` (they jumped to the homepage's own Services section). Every other page already did this.
+- Round 2 questions for Marquita are now listed together in Section 8 ("Round 2 revisions").
+- Not checked: the phone menu with the new item, and the menu link in a real browser.
+
+### 2026-12-07: Privacy Policy replaced with her revised version
+- Marquita sent a revised policy (`By-the-Book — Privacy Policy (Revised).docx`). Miguelle had put it in `privacy-policy/`, where it would have been published, so it was moved to `documentation/client-brief/` (git-ignored).
+- `privacy-policy/index.html`: her text word for word: opening paragraph, then Information We Collect, Use of Personal Data, Data Sharing, Data Retention, Cookies, Your Rights, Contact, Effective Date (December 7, 2026). "On this page" now lists all eight. The h1 stays "Privacy Policy" (her heading also names the firm). Her one sentence fragment ("For example, when you submit our contact form.") was kept as written. Contact is now her sentence with the hello@ address; the old address/phone block is gone (they are in the footer). Meta and social descriptions updated.
+- `css/privacy.css`: new `.legal__intro` (opens under the navy rule) and `.legal__link`; unused `.legal__address` removed.
+- **Things she may want to know (not raised yet):** her policy mentions analytics and cookies, but the site has neither yet (GA4 is not installed). It is fine if GA4 is added at launch. The form sends to admin@, while the policy's contact address is hello@ (both are hers).
+- Not checked in a browser.
+
+### 2026-12-07: Investigation Readiness Assessment links connected
+- Marquita: the assessment is live at **https://assessment.clearinvestigation.com**. Both "Take the Investigation Readiness Assessment" links on the Services page (section 03 box and section 06) now go there, opening in a new tab with hidden "(opens in a new tab)" text, the same way as the INVEXTRA links (`services/index.html`; placeholder comments replaced). The address loads (200; it adds `?email=&first_name=` itself). The older notes below that call the link a placeholder are out of date.
+- Not done: clicking through the assessment itself, and a browser check of the links.
+
+### 2026-12-07: team titles and new photos; contact form inbox
+- About section 07 (`about/index.html`): Marquita confirmed all three team members stay, with titles under the names: Haya Abusway, Conflict Resolution Consultant; Yeo Ju Choi, Lead Consultant, Training & Education; Giovanni Pasquale, Operations Manager. New `.team__role` in `css/about.css` (body font, 0.875rem, mist; plain case, not the founder's capitals, so the long titles wrap cleanly on phones).
+- Swapped in the three new headshots she sent: `images/headshots/{haya-abusway,yeo-ju-choi,giovanni-pasquale}-headshot-sq` (.webp + .jpg, 480×480, 13–32 KB). Originals in `documentation/source-images/team-2026-12-07/` (git-ignored). Haya's photo is no longer 200×200, so the photos could now be shown larger if wanted (layout unchanged for now). The old `haya-abusway-headshot` and `giovanni-pasquale-headshot(-m)` files are not used anywhere on the site (safe to delete; not deleted).
+- Contact form emails go to **admin@bythebookinvestigations.com**. Netlify Forms sets this in the dashboard, not the code: add it under Site configuration > Forms > Form notifications when the site is on Netlify. Recorded in `documentation/integrations.md`.
+- **Not checked in a browser** (the screenshot was blocked). Check the team row at 390px and 1440px.
+
+### 2026-12-07: INVEXTRA launch is "Early 2027" everywhere
+- Miguelle confirmed: use "Early 2027" everywhere. Checked every page: homepage ("Planned launch: Early 2027"), Services ("Planned launch: Early 2027") and About ("planned for launch in early 2027") already say so; no page says "January 2027". No site files changed. Section 9 now marks it settled.
+- The Round 1 feedback PDF (`documentation/pdf-build/checklist.py`) still lists it under "Things to confirm"; left as is because it records what was sent. Remove that item before building a Round 2 PDF.
 
 ### 2026-11-25 (end of day): Privacy Policy page built
 - New `privacy-policy/index.html` + `css/privacy.css`. **Wording is her current site's policy, word for word** (bythebookinvestigations.com/privacy-policy, copied 2026-11-25): "Use of Personal Data" (2 bullets), "Data Sharing" (2 bullets), "Data Retention", then her contact details under a plain "Contact" label. Nothing written by us; no date shown (her policy has none).

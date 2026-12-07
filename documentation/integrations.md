@@ -2,24 +2,24 @@
 
 Every outside service the site sends data to (handbook Section 13). Update this file whenever one is added or changed.
 
-## Contact form → Netlify Forms
+## Booking → Calendly (Contact page)
 
 | | |
 |---|---|
-| **Where** | `contact/index.html`, the form named `contact` (section 02) |
-| **Service** | Netlify Forms, part of the site's Netlify hosting |
-| **Account owner** | To confirm: whoever owns the Netlify site (MigsFlow or Marquita) |
-| **Where submissions go** | The Netlify dashboard (Forms > contact), plus an email for each one. The email address is set in Netlify: Site configuration > Forms > Form notifications > Add notification > Email. **To confirm:** which inbox (probably hello@bythebookinvestigations.com). |
-| **Cost** | The free plan includes 100 submissions a month. Check the current Netlify pricing before launch. |
-| **Fields sent** | name, email, phone (optional), organization (optional), topic (General question / Third-Party Protected-Class Investigations / Investigation Readiness Intensive), message |
-| **Spam** | Honeypot field `bot-field` (`netlify-honeypot="bot-field"`). Netlify's own spam filter is also on by default. |
-| **Keys or secrets** | None. Netlify finds the form in the HTML when the site is deployed (`data-netlify="true"`). |
-| **Script** | `javascript/global.js` part 10: checks the fields, posts them to Netlify in the background, shows the thank-you message. Without JavaScript the form posts normally and Netlify shows its own thank-you page. |
-| **Topic chosen by a link** | `contact/?topic=investigations` or `contact/?topic=readiness` (or `general`) ticks that topic in advance. |
-| **Tracking** | When GA4 is added, the script sends a `generate_lead` event on each successful send. Mark it as a key event in GA4. |
+| **Where** | `contact/index.html`, section 02 "It all starts with a needs assessment call" (`#book`) |
+| **Service** | Calendly, her own account (meeting-bythebookinvestigations) |
+| **Page shown** | https://calendly.com/meeting-bythebookinvestigations/needs-assessment-call ("Needs Assessment Call", 30 min). Her link had `?utm_source=chatgpt.com` on the end; it was left off. |
+| **Account owner** | Marquita (her Calendly) |
+| **Where bookings go** | Her Calendly account and calendar. Calendly sends the confirmation and reminder emails, from its own settings. Nothing goes through this site. |
+| **Cost** | Her Calendly plan. Colour settings and removing the "Powered by Calendly" ribbon depend on her plan. |
+| **How it loads** | `javascript/contact.js` adds the Calendly frame once the page has loaded and the section is near the screen (handbook Section 8: heavy embeds never slow the first paint), and resizes it to Calendly's page height. Without JavaScript, or until it loads, a direct link to the booking page shows instead. No Calendly script (widget.js) is used, only the frame. |
+| **Cookies** | Calendly shows its own cookie notice inside the frame. It can be turned off in Calendly (`hide_gdpr_banner=1`), but that is her legal call: not done. |
+| **Keys or secrets** | None. |
+| **Tracking** | When GA4 is added, `contact.js` sends a `generate_lead` event when someone books (Calendly's `calendly.event_scheduled` message). Mark it as a key event in GA4. |
 
 ### Before launch
-1. Deploy to Netlify, then check that "contact" appears under Forms in the dashboard. If it does not, check that form detection is on (Forms > Enable form detection) and redeploy.
-2. Add the email notification (above).
-3. Send a real test message from the live site and confirm it arrives in the inbox (handbook: "a real test submission before launch").
-4. Build the Privacy Policy page: the form links to `privacy-policy/`.
+1. Book a test call from the live site and confirm it reaches her calendar and both confirmation emails arrive; then cancel it.
+2. Check the calendar on a phone.
+
+## Removed: contact form (Netlify Forms)
+The Contact page form was removed on 2026-12-07 (her request: visitors were entering their details twice, once in the form and again in Calendly). Nothing on the site uses Netlify Forms now; if the site is on Netlify, form detection can stay off. The address chosen for it, admin@bythebookinvestigations.com, is no longer used by the site.

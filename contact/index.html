@@ -6,13 +6,13 @@
 
     <!-- DRAFT title and description: to be finalised in the SEO pass -->
     <title>Contact | By-the-Book Workplace Investigations</title>
-    <meta name="description" content="Contact By-the-Book Workplace Investigations about an outside investigation, help with a continuing caseload, or strengthening your team's investigation practice.">
+    <meta name="description" content="Book a needs assessment call with By-the-Book Workplace Investigations, or email us. Every inquiry is handled with discretion.">
     <!-- The page address is not final yet (CLAUDE.md, Section 9). Update this if it changes. -->
     <link rel="canonical" href="https://www.bythebookinvestigations.com/contact/">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Contact | By-the-Book Workplace Investigations">
-    <meta property="og:description" content="Let us know what you are working through.">
+    <meta property="og:description" content="Start with a conversation. Book a needs assessment call.">
     <meta property="og:url" content="https://www.bythebookinvestigations.com/contact/">
     <meta property="og:site_name" content="By-the-Book Workplace Investigations">
     <meta property="og:locale" content="en_US">
@@ -25,7 +25,7 @@
     <meta property="og:image:alt" content="By-the-Book Workplace Investigations">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Contact | By-the-Book Workplace Investigations">
-    <meta name="twitter:description" content="Let us know what you are working through.">
+    <meta name="twitter:description" content="Start with a conversation. Book a needs assessment call.">
     <meta name="twitter:image" content="https://mfebres0919.github.io/By-The-Book-Investigations/images/social/og-home.jpg">
     <meta name="twitter:image:alt" content="By-the-Book Workplace Investigations">
     <meta name="theme-color" content="#0A1A33">
@@ -43,6 +43,7 @@
     <noscript><link rel="stylesheet" href="../css/no-js.css"></noscript>
 
     <script src="../javascript/global.js" defer></script>
+    <script src="../javascript/contact.js" defer></script>
 </head>
 <body id="top">
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -73,12 +74,12 @@
             <nav class="site-nav" id="site-nav" aria-label="Main">
                 <ul class="site-nav__list">
                     <li class="site-nav__item"><a class="site-nav__link" href="../services/">Services</a></li>
-                    <li class="site-nav__item"><a class="site-nav__link" href="../#process">CLEAR <span class="nowrap">By-the-Book™</span> Investigation Framework</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="../#process">CLEAR Framework</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="https://assessment.clearinvestigation.com/" target="_blank" rel="noopener">Readiness Assessment<span class="visually-hidden"> (the free Investigation Readiness Assessment, opens in a new tab)</span></a></li>
                     <li class="site-nav__item"><a class="site-nav__link" href="../about/">About</a></li>
-                    <li class="site-nav__item"><a class="site-nav__link" href="./" aria-current="page">Contact</a></li>
                 </ul>
 
-                <a class="btn btn--primary site-nav__cta" href="../contact/">Schedule a Conversation</a>
+                <a class="btn btn--primary site-nav__cta" href="./" aria-current="page">Contact</a>
 
                 <address class="site-nav__contact">
                     <a class="site-nav__contact-link" href="tel:+18883976352">(888) 397-6352</a>
@@ -92,22 +93,21 @@
     <main id="main">
 
         <!-- ============ HERO ============
-             Her Contact page copy has not arrived. Her live Contact page ("let's work together!") is
-             older and in a different voice, so it is not reused. The heading and two paragraphs are
-             HER words from the last section of her Services page (06, "Next step"), which is the
-             section that sends people here. Replace them if she sends Contact copy.
+             HER CONTACT COPY, word for word (received 2026-12-07): heading and the first two
+             paragraphs here; the rest is in the booking section below. Only the "Contact" label is ours.
              Pale grey (the Services hero is navy), with her contact details in a navy panel beside
-             the text, over her contour-line background. At the foot, a divider shaped like the tab
-             of a file folder, rising out of the white form section below.
+             the text, over her contour-line background. The email stays visible here as a mailto
+             link for anyone who would rather write (her request). At the foot, a divider shaped like
+             the tab of a file folder, rising out of the white booking section below.
              The phone, email and address are the ones on her current site (CLAUDE.md, Section 9:
              confirm before launch). -->
         <section class="contact-hero" aria-labelledby="contact-title">
             <div class="contact-hero__inner container">
                 <div class="contact-hero__text">
                     <p class="contact-hero__eyebrow">Contact</p>
-                    <h1 class="contact-hero__title" id="contact-title">Let us know what you are working through.</h1>
-                    <p class="contact-hero__lead">You may need an outside investigator for a single case, additional help with a continuing caseload, or someone to work through your team's policies and practices with you. You do not need to choose a service before we talk.</p>
-                    <p class="contact-hero__lead">We will discuss what is happening, what you need, and whether our services fit. If they do, we will agree on the scope, responsibilities, timing, and fees before work begins.</p>
+                    <h1 class="contact-hero__title" id="contact-title">Start with a conversation.</h1>
+                    <p class="contact-hero__lead">Whether you're facing a single high-stakes matter or building a standard that protects every case after it, the starting point is the same—a conversation.</p>
+                    <p class="contact-hero__lead">Maybe you want to talk through a single case, ongoing support, or professional development for your team. Whatever brought you here, we'll help you find the right fit.</p>
                 </div>
 
                 <div class="contact-card">
@@ -136,109 +136,37 @@
             <svg class="contact-hero__divider" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="M0 100V78H560L600 22H900L940 78H1000V100Z"/></svg>
         </section>
 
-        <!-- ============ 02 THE CONTACT FORM ============
-             One form for general questions or questions about her services (Miguelle, 2026-11-24).
-             HOW IT IS SENT: Netlify Forms. Netlify reads this HTML when the site is deployed, finds
-             the form because of data-netlify="true", and emails each submission to the address set
-             in Netlify's dashboard (Site configuration > Forms > Form notifications). No keys or
-             passwords are needed in the code.
-             - name="contact" is the form's name in the Netlify dashboard.
-             - The hidden "form-name" field must match it; Netlify needs it when the script sends the form.
-             - "bot-field" is the honeypot: hidden from people, but spam bots fill it in, and Netlify
-               then throws that submission away.
-             With JavaScript (global.js part 10): the script checks the fields, shows any errors in
-             words under each field, sends the form without leaving the page, and shows the thank-you
-             message. Without JavaScript: the browser checks the "required" fields and the form posts
-             normally; Netlify then shows its own "thank you" page.
-             The wording around the form (the note about confidential details, the labels, the
-             thank-you message) is ours, not hers: ask her to review it. -->
-        <section class="enquiry" id="contact-form" aria-labelledby="enquiry-title">
-            <div class="enquiry__inner container">
-                <div class="enquiry__intro">
-                    <h2 class="enquiry__title" id="enquiry-title">Send us a message</h2>
-                    <p class="enquiry__lead">For a general question, or a question about our services.</p>
+        <!-- ============ 02 BOOK A NEEDS ASSESSMENT CALL ============
+             Replaces the contact form (2026-12-07, her request): visitors used to type their name,
+             email and message here and then again in Calendly. Now they book in one step.
+             Wording: her last two lines, word for word ("It all starts..." is split into the heading
+             and the line under it). "Prefer to email?" under the calendar is ours.
+             THE CALENDAR: her Calendly "Needs Assessment Call" page, shown in a frame. It is a heavy
+             embed (handbook Section 8), so it is NOT in the HTML: javascript/contact.js adds it
+             only when this section comes near the screen, then grows the frame to fit Calendly's
+             page. Until then the box shows "Loading available times" and a direct link. Without
+             JavaScript the link is all that shows. Calendly sends her its own confirmation and
+             reminder emails; nothing is sent through this site. -->
+        <section class="booking" id="book" aria-labelledby="booking-title">
+            <div class="booking__inner container">
+                <div class="booking__intro">
+                    <h2 class="booking__title" id="booking-title">It all starts with a needs assessment call.</h2>
+                    <p class="booking__lead">Pick a time below and let's talk.</p>
 
-                    <!-- Her Services build note: "Do not request case names or confidential records." -->
-                    <div class="enquiry__note">
-                        <svg class="enquiry__note-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
-                        <p class="enquiry__note-text"><strong>Please keep it general.</strong> Do not include the names of the people involved, case details, or confidential records. We will talk about what we need once we are in touch.</p>
+                    <div class="booking__note">
+                        <svg class="booking__note-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+                        <p class="booking__note-text">Every inquiry is handled with discretion.</p>
                     </div>
                 </div>
 
-                <div class="enquiry__body">
-                    <form class="enquiry-form" name="contact" method="POST" action="/contact/" data-netlify="true" netlify-honeypot="bot-field">
-                        <input type="hidden" name="form-name" value="contact">
-                        <!-- The honeypot: hidden from people and from screen readers -->
-                        <p class="enquiry-form__trap" aria-hidden="true">
-                            <label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
-                        </p>
-
-                        <!-- Read aloud by screen readers when the form has errors or a sending problem -->
-                        <p class="enquiry-form__status" role="status" aria-live="polite"></p>
-
-                        <div class="enquiry-form__grid">
-                            <div class="field">
-                                <label class="field__label" for="contact-name">Full name</label>
-                                <input class="field__input" id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error">
-                                <p class="field__error" id="contact-name-error"></p>
-                            </div>
-                            <div class="field">
-                                <label class="field__label" for="contact-email">Email</label>
-                                <input class="field__input" id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error">
-                                <p class="field__error" id="contact-email-error"></p>
-                            </div>
-                            <div class="field">
-                                <label class="field__label" for="contact-phone">Phone <span class="field__optional">(optional)</span></label>
-                                <input class="field__input" id="contact-phone" name="phone" type="tel" autocomplete="tel">
-                            </div>
-                            <div class="field">
-                                <label class="field__label" for="contact-org">Organization <span class="field__optional">(optional)</span></label>
-                                <input class="field__input" id="contact-org" name="organization" type="text" autocomplete="organization">
-                            </div>
-                        </div>
-
-                        <!-- The topic. Her exact service names. A link can choose one in advance, for
-                             example contact/?topic=readiness (global.js part 10). -->
-                        <fieldset class="field choices" aria-describedby="contact-topic-error">
-                            <legend class="field__label">What is this about?</legend>
-                            <div class="choices__list">
-                                <label class="choice">
-                                    <input class="choice__input" type="radio" name="topic" value="General question" data-topic="general" required>
-                                    <span class="choice__text">A general question</span>
-                                </label>
-                                <label class="choice">
-                                    <input class="choice__input" type="radio" name="topic" value="Third-Party Protected-Class Investigations" data-topic="investigations">
-                                    <span class="choice__text">Third-Party Protected-Class Investigations</span>
-                                </label>
-                                <label class="choice">
-                                    <input class="choice__input" type="radio" name="topic" value="Investigation Readiness Intensive" data-topic="readiness">
-                                    <span class="choice__text">Investigation Readiness Intensive</span>
-                                </label>
-                            </div>
-                            <p class="field__error" id="contact-topic-error"></p>
-                        </fieldset>
-
-                        <div class="field">
-                            <label class="field__label" for="contact-message">Message</label>
-                            <textarea class="field__input field__input--area" id="contact-message" name="message" rows="6" required aria-describedby="contact-message-hint contact-message-error"></textarea>
-                            <p class="field__hint" id="contact-message-hint">A few lines on what you are working through.</p>
-                            <p class="field__error" id="contact-message-error"></p>
-                        </div>
-
-                        <div class="enquiry-form__foot">
-                            <button class="btn btn--primary enquiry-form__send" type="submit">Send message</button>
-                            <p class="enquiry-form__privacy">See our <a href="../privacy-policy/">Privacy Policy</a> for how we handle your details.</p>
-                        </div>
-                    </form>
-
-                    <!-- Shown by the script once Netlify confirms the message arrived. Focus moves to
-                         the heading so screen readers announce it. -->
-                    <div class="enquiry-done" hidden>
-                        <svg class="enquiry-done__mark" aria-hidden="true" focusable="false" viewBox="0 0 96 96"><path d="M10 48h64"/><rect x="78" y="43.5" width="9" height="9"/></svg>
-                        <h3 class="enquiry-done__title" tabindex="-1">Thank you. Your message has been sent.</h3>
-                        <p class="enquiry-done__text">We will reply by email. If it is urgent, call us at <a href="tel:+18883976352">(888) 397-6352</a>.</p>
+                <div class="booking__calendar" data-calendly="https://calendly.com/meeting-bythebookinvestigations/needs-assessment-call">
+                    <div class="booking__fallback">
+                        <p class="booking__loading">Loading available times…</p>
+                        <a class="booking__link" href="https://calendly.com/meeting-bythebookinvestigations/needs-assessment-call" target="_blank" rel="noopener">Open the booking calendar<span class="visually-hidden"> (opens in a new tab)</span></a>
                     </div>
                 </div>
+
+                <p class="booking__email">Prefer to email? Write to us at <a href="mailto:hello@bythebookinvestigations.com">hello@<wbr>bythebookinvestigations.com</a>.</p>
             </div>
         </section>
 
@@ -295,6 +223,11 @@
                     Join the INVEXTRA waitlist<span class="visually-hidden"> (opens in a new tab)</span>
                 </a>
             </div>
+        </div>
+
+        <!-- Legal disclaimer: her wording, word for word (round 2, 2026-12-07). On every page. -->
+        <div class="site-footer__legal container">
+            <p class="site-footer__disclaimer">The content on this website is provided for general informational and educational purposes only and does not constitute legal advice. <span class="nowrap">By-the-Book</span> Workplace Investigations provides independent workplace investigation and training services. Using this website, contacting us, or booking a call does not create an attorney-client relationship. Any legal representation requires a separate, written engagement.</p>
         </div>
 
         <div class="site-footer__bar">

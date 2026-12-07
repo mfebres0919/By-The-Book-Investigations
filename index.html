@@ -78,18 +78,19 @@
             </button>
 
             <nav class="site-nav" id="site-nav" aria-label="Main">
-                <!-- Links follow the order of the homepage sections. "CLEAR By-the-Book™ Investigation Framework" (her
-                     exact term, round-two feedback) jumps to that section on the homepage (it has no page of
-                     its own); the others go to their own pages. The separate "Investigation Capacity Retainer"
-                     link was removed at her suggestion: the retainer already appears under Services. -->
+                <!-- Menu (her round 2 list, 2026-12-07): Services · CLEAR Framework · Readiness Assessment ·
+                     About · Contact. "CLEAR Framework" is her short name for the CLEAR By-the-Book™
+                     Investigation Framework and jumps to that section on the homepage. "Readiness
+                     Assessment" goes to her live assessment in a new tab. Contact is the burgundy button
+                     (it replaced the separate "Schedule a Conversation" button). -->
                 <ul class="site-nav__list">
                     <li class="site-nav__item"><a class="site-nav__link" href="services/">Services</a></li>
-                    <li class="site-nav__item"><a class="site-nav__link" href="#process">CLEAR <span class="nowrap">By-the-Book™</span> Investigation Framework</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="#process">CLEAR Framework</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="https://assessment.clearinvestigation.com/" target="_blank" rel="noopener">Readiness Assessment<span class="visually-hidden"> (the free Investigation Readiness Assessment, opens in a new tab)</span></a></li>
                     <li class="site-nav__item"><a class="site-nav__link" href="about/">About</a></li>
-                    <li class="site-nav__item"><a class="site-nav__link" href="contact/">Contact</a></li>
                 </ul>
 
-                <a class="btn btn--primary site-nav__cta" href="contact/">Schedule a Conversation</a>
+                <a class="btn btn--primary site-nav__cta" href="contact/">Contact</a>
 
                 <!-- Contact details: shown in the phone menu only. Taken from the current live site; confirm with the client. -->
                 <address class="site-nav__contact">
@@ -825,13 +826,13 @@
             </div>
 
             <!-- The service names are her exact terms (her design notes list them for the nav, footer and links).
-                 Each jumps to its section on the homepage. When the Services page is built, point these
-                 at the matching parts of that page instead. -->
+                 The retainer and single-case links go to their sections on the Services page (2026-12-07),
+                 like the footer on every other page. -->
             <nav class="site-footer__col site-footer__col--wide" aria-label="Services" data-reveal="fade">
                 <h2 class="site-footer__heading">Services</h2>
                 <ul class="site-footer__list" role="list">
-                    <li><a class="site-footer__link" href="#services">Investigation Capacity Retainer</a></li>
-                    <li><a class="site-footer__link" href="#services">Single-Case Investigation</a></li>
+                    <li><a class="site-footer__link" href="services/#retainer">Investigation Capacity Retainer</a></li>
+                    <li><a class="site-footer__link" href="services/#single-case">Single-Case Investigation</a></li>
                     <li><a class="site-footer__link" href="#readiness">Investigation Readiness Intensive</a></li>
                     <li><a class="site-footer__link" href="#process">CLEAR <span class="nowrap">By-the-Book™</span> Investigation Framework</a></li>
                 </ul>
@@ -861,6 +862,11 @@
                     Join the INVEXTRA waitlist<span class="visually-hidden"> (opens in a new tab)</span>
                 </a>
             </div>
+        </div>
+
+        <!-- Legal disclaimer: her wording, word for word (round 2, 2026-12-07). On every page. -->
+        <div class="site-footer__legal container">
+            <p class="site-footer__disclaimer">The content on this website is provided for general informational and educational purposes only and does not constitute legal advice. <span class="nowrap">By-the-Book</span> Workplace Investigations provides independent workplace investigation and training services. Using this website, contacting us, or booking a call does not create an attorney-client relationship. Any legal representation requires a separate, written engagement.</p>
         </div>
 
         <div class="site-footer__bar">

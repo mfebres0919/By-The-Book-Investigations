@@ -83,6 +83,12 @@
   scroll-margin-top: calc(var(--header-h) + 1.5rem);   /* so a jump from "On this page" isn't hidden under the header */
 }
 .legal__section:first-child { border-top: 2px solid var(--color-navy); }
+/* Her opening paragraph, before the first heading: sits under the navy rule that opens the policy */
+.legal__intro {
+  padding-block: 2rem;
+  border-top: 2px solid var(--color-navy);
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+}
 .legal__heading {
   margin-bottom: 0.875rem;
   font-size: clamp(1.375rem, 1.2rem + 0.9vw, 1.875rem);
@@ -109,14 +115,8 @@
   background: var(--color-burgundy);
 }
 
-.legal__address {
-  display: grid;
-  gap: 0.5rem;
-  font-style: normal;
-}
-.legal__address a {
-  justify-self: start;
-  padding-block: 0.125rem;
+/* The email address in "Contact" */
+.legal__link {
   color: var(--color-burgundy);
   font-weight: 600;
   text-underline-offset: 0.25em;

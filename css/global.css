@@ -535,6 +535,17 @@ main,
 }
 .site-footer__link--arrow { font-weight: 600; text-decoration-color: var(--color-rule); }
 
+/* Her legal disclaimer: small print above the copyright line, under a hairline */
+.site-footer__legal {
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--color-rule);
+}
+.site-footer__disclaimer {
+  max-width: 62rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
 .site-footer__bar { border-top: 1px solid var(--color-rule); }
 .site-footer__bar-inner {
   display: flex;

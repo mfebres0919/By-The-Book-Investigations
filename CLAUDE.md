@@ -283,7 +283,7 @@ From the proposal (Section 3a) and the header: **Services** (and its detail page
 ### Before showing Marquita the round-two homepage
 - [ ] Miguelle finishes reviewing the whole page on a real phone.
 - [ ] Decide whether to push the waiting commits (see "Git" above).
-- [ ] **Remake the social preview image** (`images/social/og-home.jpg`). It still shows the old conference-room hero. Handbook: render the hero at 1200 x 630 with the animations finished.
+- [x] ~~Remake the social preview image~~ **Done 2026-12-07.** (`images/social/og-home.jpg`). It still shows the old conference-room hero. Handbook: render the hero at 1200 x 630 with the animations finished.
 - [ ] Checks never done on the round-two work: real phones, **Safari and Firefox**, tablet widths, keyboard and screen-reader passes, reduce-motion in a real browser, PageSpeed (needs a deployed address). Everything so far was checked only with an automated Chrome at 390 and 1440 pixels wide (sometimes 320, 768, 1024).
 - [ ] Go through "Round two: to raise with Marquita" at the top of Section 8.
 
@@ -425,6 +425,11 @@ Points from her round 2 changes. Nothing was changed on the site for these; her 
 ## 10. Change log
 
 Newest first. One entry per working session or per significant change: what changed, which files, and anything left unverified.
+
+### 2026-12-07: social preview image remade; preview tags point at GitHub Pages
+- `images/social/og-home.jpg` remade from the current hero (navy, the lines at rest with the one straight line, eyebrow, headline on three lines, paragraph, button and link): 1200 x 630, 72 KB, all words inside the middle 630 x 630. **How:** a temporary copy of `index.html` with the header, trust strip and other sections hidden and the hero fixed at 630px tall (headline 58px, paragraph 590px wide, "By-the-Book" kept on one line), photographed in headless Chrome with `--force-prefers-reduced-motion` so the lines are drawn already at rest; the copy was deleted afterwards.
+- On all five pages: `og:url` now points at the GitHub Pages preview (Miguelle, so opengraph.xyz shows the preview, not her live domain); `og:image` and `twitter:image` already did and now end in `?v=2` so social sites fetch the new picture. The canonical link stays on the live domain. **AT LAUNCH: switch og:url, og:image and twitter:image to the live domain on every page** (the comment in the homepage `<head>` says the same).
+- Not checked: opengraph.xyz itself (Miguelle is checking after the push).
 
 ### 2026-12-07: menu shortened, Contact is the button; legal disclaimer in the footer
 - **Menu on all five pages** (her round 2 list): Services · CLEAR Framework · Readiness Assessment · About · **Contact** (burgundy button). "CLEAR By-the-Book™ Investigation Framework" is now "CLEAR Framework" in the menu only (the footer and page copy keep the full name). The separate "Schedule a Conversation" button is gone from the header; Contact took its place and style (`.site-nav__cta`), with `aria-current="page"` on the Contact page. The "Schedule a Conversation" buttons inside the pages are unchanged. "Readiness Assessment" was already there (added earlier today).

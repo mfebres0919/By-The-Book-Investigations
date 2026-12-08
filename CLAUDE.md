@@ -427,6 +427,7 @@ Points from her round 2 changes. Nothing was changed on the site for these; her 
 Newest first. One entry per working session or per significant change: what changed, which files, and anything left unverified.
 
 ### 2026-12-07: no border around the Calendly calendar
+- "Prefer to email? Write to us at hello@…" under the calendar is now centred (`.booking__email`, `text-align: center`).
 - Miguelle asked to remove the dark border around the Calendly area on Contact. `.booking__calendar` in `css/contact.css` no longer has any border (it had a grey outline and a 2px navy top line, meant to disappear once Calendly loaded). Calendly's own card is the only frame now.
 
 ### 2026-12-07: confirmed by Marquita

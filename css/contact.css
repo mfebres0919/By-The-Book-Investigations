@@ -234,7 +234,7 @@ a.contact-card__value:hover { text-decoration-color: var(--color-white); }
   overflow-wrap: anywhere;
 }
 .booking__link { display: inline-block; padding-block: 0.5rem; }   /* taller tap target */
-.booking__email { font-size: 1rem; }
+.booking__email { font-size: 1rem; text-align: center; }   /* centred under the calendar (Miguelle, 2026-12-07) */
 
 @media (min-width: 48rem) {
   .booking__intro {

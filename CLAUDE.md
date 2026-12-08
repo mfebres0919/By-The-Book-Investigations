@@ -414,7 +414,7 @@ Points from her round 2 changes. Nothing was changed on the site for these; her 
 - **The name of the fourth page.** The proposal calls it "The Investigation Capacity"; the menu currently says "Investigation Capacity". Her live site has an "Investigation Readiness Intensive" page, which may be the same service.
 - **Where "Schedule a Conversation" goes.** It points at `contact/` for now. It could instead open the consultation tab of the contact form, or Calendly.
 - ~~The INVEXTRA waitlist address.~~ **Settled 2026-11-18: the button goes to `https://invextra.ai/`.** Her questionnaire says so in her own words ("Join the INVEXTRA Waitlist" (routes to invextra.ai)). Do not ask her again.
-- **Contact details in the phone menu:** (888) 397-6352, hello@bythebookinvestigations.com, and 2591 Dallas Parkway, Suite 300, Frisco, TX 75034. Copied from her current site; confirm they are current and that she wants the street address shown.
+- ~~Contact details~~ **Confirmed 2026-12-07 (Marquita): phone, email and address are correct, and she wants the street address shown.** Was: **Contact details in the phone menu:** (888) 397-6352, hello@bythebookinvestigations.com, and 2591 Dallas Parkway, Suite 300, Frisco, TX 75034. Copied from her current site; confirm they are current and that she wants the street address shown.
 - ~~INVEXTRA launch timing.~~ **Settled 2026-12-07: "Early 2027" everywhere** (Miguelle). Never "January 2027", even though her Services and About copy say so. Do not ask her again.
 - ~~Which inbox gets the form emails.~~ **Settled 2026-12-07: admin@bythebookinvestigations.com** (set in Netlify when the site moves there; `documentation/integrations.md`).
 - **Contact form wording.** The note about confidential details ("Please keep it general…"), the labels, the "For a general question…" line, the error messages and the thank-you message are ours, not hers: ask her to review. Also confirm which inbox gets the form emails and who owns the Netlify account (`documentation/integrations.md`).
@@ -425,6 +425,13 @@ Points from her round 2 changes. Nothing was changed on the site for these; her 
 ## 10. Change log
 
 Newest first. One entry per working session or per significant change: what changed, which files, and anything left unverified.
+
+### 2026-12-07: no border around the Calendly calendar
+- Miguelle asked to remove the dark border around the Calendly area on Contact. `.booking__calendar` in `css/contact.css` no longer has any border (it had a grey outline and a 2px navy top line, meant to disappear once Calendly loaded). Calendly's own card is the only frame now.
+
+### 2026-12-07: confirmed by Marquita
+- **Contact details are correct** ((888) 397-6352, hello@bythebookinvestigations.com, 2591 Dallas Parkway, Suite 300, Frisco, TX 75034) and **she wants the street address shown** (it already is: phone menu, Contact page, footer). **"Founder" is right** for her title on the About page. Nothing on the site changed. Do not ask her again.
+- Still open from the round 2 list (Section 8): tracking tools, Privacy Policy wording (contact form mention and the sentence fragment), "matter" vs "case", Calendly's cookie notice. These went to her in Miguelle's follow-up email.
 
 ### 2026-12-07: social preview image remade; preview tags point at GitHub Pages
 - `images/social/og-home.jpg` remade from the current hero (navy, the lines at rest with the one straight line, eyebrow, headline on three lines, paragraph, button and link): 1200 x 630, 72 KB, all words inside the middle 630 x 630. **How:** a temporary copy of `index.html` with the header, trust strip and other sections hidden and the hero fixed at 630px tall (headline 58px, paragraph 590px wide, "By-the-Book" kept on one line), photographed in headless Chrome with `--force-prefers-reduced-motion` so the lines are drawn already at rest; the copy was deleted afterwards.

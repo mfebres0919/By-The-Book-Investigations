@@ -200,14 +200,12 @@ a.contact-card__value:hover { text-decoration-color: var(--color-white); }
 }
 .booking__note-text { font-size: 1rem; font-weight: 600; }
 
-/* The calendar box. Its height starts at Calendly's usual size and then follows the size
+/* The calendar box, with no outline. Its height starts at Calendly's usual size and then follows the size
    Calendly reports (--frame-h, set by contact.js), so the page scrolls, not the frame. */
 .booking__calendar {
   position: relative;
   min-height: var(--frame-h, 43.75rem);
-  border: 1px solid var(--color-rule);
-  border-top: 2px solid var(--color-navy);
-  background: var(--color-white);
+  background: var(--color-white);           /* no border: Calendly draws its own card (Miguelle, 2026-12-07) */
 }
 .booking__frame {
   display: block;
@@ -228,8 +226,6 @@ a.contact-card__value:hover { text-decoration-color: var(--color-white); }
   text-align: center;
 }
 .booking__calendar.is-ready .booking__fallback { display: none; }
-/* Calendly draws its own card, so the outline is only for the empty box while it loads */
-.booking__calendar.is-ready { border-color: transparent; }
 .booking__link,
 .booking__email a {
   color: var(--color-burgundy);

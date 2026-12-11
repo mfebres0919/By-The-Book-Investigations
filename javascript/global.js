@@ -1,6 +1,6 @@
 /* ==========================================================================
    global.js: behavior shared by every page
-   1. Phone menu   2. Back-to-top button   3. Tabs   4. Reveal on scroll   5. Footer year   6. Counting numbers   7. Smooth questions   8. Hero lines   9. CLEAR marks   (the Calendly calendar is in contact.js)
+   1. Phone menu   2. Back-to-top button   3. Tabs   4. Reveal on scroll   5. Footer year   6. Counting numbers   7. Smooth questions   8. Hero lines   9. CLEAR marks   10. HubSpot tracking   (the Calendly calendar is in contact.js)
    Loaded with "defer", so the HTML is ready by the time this runs.
    ========================================================================== */
 
@@ -619,4 +619,23 @@
     });
   }, { threshold: 0.6 });
   Array.prototype.forEach.call(marks, function (mark) { watcher.observe(mark); });
+})();
+
+/* ---------- 10. HubSpot tracking ----------
+   Marquita's HubSpot account (portal 243084810, same code as her old Squarespace site; confirmed 2026-12-11).
+   Only runs on her real domain, so visits to the GitHub preview or a local copy never reach her HubSpot.
+   Loaded after the page has finished loading (and the browser is idle) so it doesn't slow the first paint (handbook Section 8).
+   Its cookie banner and chat widget, if any, are switched on or off in HubSpot itself, not here. */
+(function () {
+  if (!/(^|\.)bythebookinvestigations\.com$/.test(window.location.hostname)) return;
+  function load() {
+    if (document.getElementById('hs-script-loader')) return;
+    var s = document.createElement('script');
+    s.id = 'hs-script-loader';
+    s.async = true;
+    s.src = 'https://js-na2.hs-scripts.com/243084810.js';
+    document.head.appendChild(s);
+  }
+  function whenIdle() { ('requestIdleCallback' in window) ? window.requestIdleCallback(load, { timeout: 3000 }) : window.setTimeout(load, 1500); }
+  if (document.readyState === 'complete') whenIdle(); else window.addEventListener('load', whenIdle);
 })();

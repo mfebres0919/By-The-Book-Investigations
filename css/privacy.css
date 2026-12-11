@@ -133,6 +133,7 @@
     align-items: start;
     padding-top: 3rem;
   }
+  .legal--single { grid-template-columns: minmax(0, 1fr); }   /* the 404 page: no "On this page" list, one column */
   .legal__toc {
     position: sticky;
     top: calc(var(--header-h) + 2rem);

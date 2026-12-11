@@ -1,0 +1,39 @@
+# Netlify redirects (handbook Section 12). Read top to bottom; the first match wins.
+# GitHub Pages ignores this file, so none of this works on the preview, only once the site is on Netlify.
+
+# --- Private project files: never public (they are in the repo, and Netlify publishes the repo root) ---
+/CLAUDE.md            /404.html  404!
+/handbook/*           /404.html  404!
+/documentation/*      /404.html  404!
+/.gitignore           /404.html  404!
+/.gitattributes       /404.html  404!
+
+# --- Old Squarespace addresses that have a new home (301 = moved for good, keeps search ranking) ---
+# Kept as they were, no redirect needed: /about-us, /contact-us, /services, /privacy-policy
+/about                                   /about-us/                    301
+/contact                                 /contact-us/                  301
+/home                                    /                             301
+/old-home                                /                             301
+/home-in-progress                        /                             301
+/new-page                                /                             301
+/schedulecall                            /contact-us/#book             301
+/book-a-call-landing-page                /contact-us/#book             301
+/call-booking-partnerships               /contact-us/#book             301
+/all-services                            /services/                    301
+/service-plans                           /services/#retainer           301
+/third-party-investigations              /services/#investigations     301
+/investigation-readiness-intensive       /services/#readiness          301
+/clear-framework                         /#process                     301
+/invextra-waitlist                       https://invextra.ai/          301
+/cci-ai-civil-rights-investigators-waitlist  https://invextra.ai/      301
+/cci-packages                            /services/                    301
+/cci-discrimination-investigations       /services/#investigations     301
+/cci-discrimination-investigations-1     /services/#investigations     301
+/cci-discrimination-investigations-1-1   /services/#investigations     301
+/cci-discrimination-investigations-1-2   /services/#investigations     301
+/cci-industries-*                        /services/                    301
+
+# --- Not redirected yet, waiting on Marquita (CLAUDE.md Section 9): these show the 404 page ---
+# /fair-housing-workshops, /investigations-guide, /investigation-guide-download-page, /resources-1,
+# /cci-blog and its posts, /articles and its posts, and the old Course Correction Consulting pages
+# (DEI pages, /shop, /membership-community, /executive-mastermind, /free-dei-report, /circles-for-dei-teams, ...)

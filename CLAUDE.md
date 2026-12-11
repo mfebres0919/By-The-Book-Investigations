@@ -132,7 +132,7 @@ Source: `documentation/client-brief/website-proposal-final-2026-10-20.pdf` (read
 | Page | Purpose | Planned address |
 |---|---|---|
 | Home | First impression: who they are, what they do, clear next steps | `/` |
-| About | The firm, its expertise, what builds trust | `about/` |
+| About | The firm, its expertise, what builds trust | `about-us/` (renamed from `about/` 2026-12-11 to match her old address) |
 | Services | Service cards covering everything offered. **Each service links to its own detail page** (included at no extra charge). | `services/` and `services/<service-name>/` |
 | ~~The Investigation Capacity~~ | **Dropped 2026-12-07 (Marquita):** the retainer is covered on the Services page and booking lives on the Contact page. In its place, the menu has a "Readiness Assessment" tab linking to her live assessment (https://assessment.clearinvestigation.com). Never built. | ~~`investigation-capacity/`~~ |
 | Contact | **Changed 2026-12-07 (Marquita): her copy, her contact details (email as a mailto) and her Calendly "Needs Assessment Call" shown on the page, so visitors book in one step.** The contact form is gone (visitors were entering their details twice). Before that (2026-11-24): a hero and one Netlify contact form. | `contact/` |
@@ -181,9 +181,9 @@ This is a first look, not the full audit that handbook Section 18 requires.
 | `css/global.css` | Fonts, design tokens, reset, buttons, header and navigation, back-to-top. Shared by every page. |
 | `css/styles.css` | Homepage only: one block of rules per section, in page order |
 | `services/index.html` | The Services page (all six sections built, awaiting review). Copy from `Services Page (Final).docx`. |
-| `contact/index.html` | The Contact page: hero + one contact form (Netlify Forms). Built, awaiting review. |
+| `contact-us/index.html` | The Contact page: hero, contact card and the Calendly booking calendar (folder renamed from `contact/` 2026-12-11). |
 | `css/contact.css` | Contact page only. The page loads `global.css` + `contact.css`. |
-| `about/index.html` | The About page: all eight sections built (hero to 08 Let's talk), awaiting review. Copy from `Homepage and About Us.docx`, second half. |
+| `about-us/index.html` | The About page: all eight sections built (hero to 08 Let's talk), awaiting review. Copy from `Homepage and About Us.docx`, second half. |
 | `css/about.css` | About page only. The page loads `global.css` + `about.css`. |
 | `privacy-policy/index.html` | The Privacy Policy page: her revised policy word for word (`documentation/client-brief/By-the-Book — Privacy Policy (Revised).docx`, received 2026-12-07). |
 | `css/privacy.css` | Privacy Policy page only. |
@@ -401,7 +401,7 @@ Points from her round 2 changes. Nothing was changed on the site for these; her 
 
 ## 9. To confirm before launch
 
-**Page addresses (decide later; do not launch without this)**
+**Page addresses: settled 2026-12-11.** Miguelle: keep her old addresses where a page still exists, so `about-us/`, `contact-us/`, `services/` (a folder on her old site) and `privacy-policy/` match Squarespace. Every other old address is in `_redirects` (redirected, or listed as waiting on Marquita). The questions below are kept for history.
 - **What address should each link use: the ones she has now, or new ones?** For example, her current site uses `/about-us`, `/contact-us`, `/third-party-investigations` and `/schedulecall`, while the new navigation currently points at `about/`, `contact/`, `services/` and `investigation-capacity/`.
 - Keeping an existing address means no redirect and no risk to that page's search ranking. Changing it means a 301 redirect from the old address (handbook Sections 12 and 18).
 - Whatever is decided, every one of the roughly 95 old addresses needs a row in the URL map: keep, redirect or retire.
@@ -425,6 +425,17 @@ Points from her round 2 changes. Nothing was changed on the site for these; her 
 ## 10. Change log
 
 Newest first. One entry per working session or per significant change: what changed, which files, and anything left unverified.
+
+### 2026-12-11: launch clean-up: page addresses match her old site, redirects, 404, sitemap, schema
+- **Page addresses now match her Squarespace site** (Miguelle): `about/` → `about-us/` and `contact/` → `contact-us/` (folders renamed with `git mv`). Every link, canonical and `og:url` on the five pages updated; file comments in `contact.js`, `contact.css`, `about.css` too. `services/` and `privacy-policy/` already matched. Older log entries below still say `about/` and `contact/`.
+- **`_redirects`** (new, Netlify only; GitHub Pages ignores it): 301s from her old addresses: `/about`, `/contact`, `/home` and old drafts → home or the new pages; `/schedulecall`, `/book-a-call-landing-page`, `/call-booking-partnerships` → `/contact-us/#book`; `/all-services`, `/cci-packages`, `/cci-industries-*` → `/services/`; `/service-plans` → `#retainer`; `/third-party-investigations` and `/cci-discrimination-investigations*` → `#investigations`; `/investigation-readiness-intensive` → `#readiness`; `/clear-framework` → `/#process`; `/invextra-waitlist` and `/cci-ai-civil-rights-investigators-waitlist` → invextra.ai. Also blocks `CLAUDE.md`, `handbook/`, `documentation/` and the git dotfiles with a 404 (Netlify publishes the repo root; same lesson as migsflow.com).
+- **Waiting on Marquita, so they show the 404 page for now:** `/fair-housing-workshops`, `/investigations-guide` (+ download page, `/resources-1`), both blogs (`/cci-blog`, `/articles`) and the old Course Correction Consulting pages. Ask: does she still offer fair housing workshops and the free guide, and should any blog posts come across?
+- **`404.html`** (new): her header and footer, the Privacy Policy's quiet header (`privacy.css`, new `.legal--single` so the text isn't squeezed into the "On this page" column), "This page has moved or no longer exists." and links to Home, Services, About, Contact. Root paths (`/css/…`) so it works at any depth on Netlify; on the GitHub Pages preview it shows unstyled. `noindex`. Wording is ours.
+- **`robots.txt`** and **`sitemap.xml`** (new): the five pages, www domain, trailing slashes.
+- **Homepage JSON-LD** (`ProfessionalService`): name, url, logo, phone, email, Frisco address, founder. Only facts shown on the site; no ratings, no `sameAs` (no social links on the site).
+- Privacy Policy Effective Date now **December 11, 2026** (Miguelle).
+- HubSpot can only be tested once the domain points at the new site: add to the launch email to Marquita.
+- Checked: every relative link and #anchor on the six pages resolves (script); JSON-LD parses. Not checked: the redirects (only testable on Netlify), the 404 page styled (only on Netlify), Rich Results Test.
 
 ### 2026-12-11: Marquita's answers to the round 2 questions
 - Her answers: (1) she uses **HubSpot** only; (2) yes, update the Privacy Policy for Calendly and fix the grammar; (3) **"case"**, not "matter"; (4) **keep** Calendly's cookie notice and mention it in the Privacy Policy.

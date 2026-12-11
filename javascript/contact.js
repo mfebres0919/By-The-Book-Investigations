@@ -1,5 +1,5 @@
 /* ==========================================================================
-   contact.js: the Contact page only (contact/index.html)
+   contact.js: the Contact page only (contact-us/index.html)
    Adds her Calendly "Needs Assessment Call" calendar to the booking section.
    ========================================================================== */
 

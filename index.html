@@ -54,6 +54,31 @@
     <noscript><link rel="stylesheet" href="css/no-js.css"></noscript>
 
     <script src="javascript/global.js" defer></script>
+    <!-- Business details for Google (handbook Section 12; approved exception: JSON-LD is data, not code).
+         Everything here is shown on the site: name, phone, email and address (confirmed by Marquita 2026-12-07)
+         and the founder. No ratings. Validate with Google's Rich Results Test after launch. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "By-the-Book Workplace Investigations",
+      "url": "https://www.bythebookinvestigations.com/",
+      "logo": "https://www.bythebookinvestigations.com/images/brand/by-the-book-logo-sm.png",
+      "image": "https://www.bythebookinvestigations.com/images/social/og-home.jpg",
+      "description": "Independent, attorney-led protected-class workplace investigations, investigation capacity retainers and investigation readiness training.",
+      "telephone": "+1-888-397-6352",
+      "email": "hello@bythebookinvestigations.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2591 Dallas Parkway, Suite 300",
+        "addressLocality": "Frisco",
+        "addressRegion": "TX",
+        "postalCode": "75034",
+        "addressCountry": "US"
+      },
+      "founder": { "@type": "Person", "name": "Marquita M. Booker" }
+    }
+    </script>
 </head>
 <body id="top">
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -90,10 +115,10 @@
                     <li class="site-nav__item"><a class="site-nav__link" href="services/">Services</a></li>
                     <li class="site-nav__item"><a class="site-nav__link" href="#process">CLEAR Framework</a></li>
                     <li class="site-nav__item"><a class="site-nav__link" href="https://assessment.clearinvestigation.com/" target="_blank" rel="noopener">Readiness Assessment<span class="visually-hidden"> (the free Investigation Readiness Assessment, opens in a new tab)</span></a></li>
-                    <li class="site-nav__item"><a class="site-nav__link" href="about/">About</a></li>
+                    <li class="site-nav__item"><a class="site-nav__link" href="about-us/">About</a></li>
                 </ul>
 
-                <a class="btn btn--primary site-nav__cta" href="contact/">Contact</a>
+                <a class="btn btn--primary site-nav__cta" href="contact-us/">Contact</a>
 
                 <!-- Contact details: shown in the phone menu only. Taken from the current live site; confirm with the client. -->
                 <address class="site-nav__contact">
@@ -151,7 +176,7 @@
                     <!-- One button only (her design note). The second action is a plain text link that jumps
                          down to the two ways of working together. -->
                     <div class="hero__actions">
-                        <a class="btn btn--light hero__btn" href="contact/">Schedule a Conversation</a>
+                        <a class="btn btn--light hero__btn" href="contact-us/">Schedule a Conversation</a>
                         <a class="hero__link" href="#services">How the work is structured</a>
                     </div>
                 </div>
@@ -324,7 +349,7 @@
                             <li class="way__item">Flexibility to reassess capacity as your caseload changes</li>
                         </ul>
                         <p class="way__text">You keep responsibility for the organization's decisions. We take on the impartial fact-finding, analysis, and reporting within the agreed scope.</p>
-                        <a class="btn btn--navy way__btn" href="contact/">Schedule a Conversation<span class="visually-hidden"> about an Investigation Capacity Retainer</span></a>
+                        <a class="btn btn--navy way__btn" href="contact-us/">Schedule a Conversation<span class="visually-hidden"> about an Investigation Capacity Retainer</span></a>
                     </article>
 
                     <article class="way" data-reveal="up">
@@ -333,7 +358,7 @@
                         <p class="way__tagline">For the case that needs to be handled outside your team.</p>
                         <p class="way__text">Maybe the case involves a senior executive, someone in the investigation unit's reporting chain, a potential conflict of interest, or likely public scrutiny. Maybe it is simply one case your team cannot absorb. We can take on a single investigation without an ongoing commitment.</p>
                         <p class="way__text">We agree on the scope, likely milestones, and fee structure before beginning. Then we investigate the allegations, evaluate the evidence against the applicable standards, and provide a report your decision-makers can actually use.</p>
-                        <a class="btn btn--navy way__btn" href="contact/">Schedule a Conversation<span class="visually-hidden"> about a Single-Case Investigation</span></a>
+                        <a class="btn btn--navy way__btn" href="contact-us/">Schedule a Conversation<span class="visually-hidden"> about a Single-Case Investigation</span></a>
                     </article>
                 </div>
             </div>
@@ -431,7 +456,7 @@
 
                 <div class="intensive__head">
                     <p class="intensive__sub" data-reveal="fade" data-delay="2">A working look at whether your investigation process is ready for the cases it has to carry.</p>
-                    <a class="btn btn--navy intensive__btn" data-reveal="fade" data-delay="3" href="contact/">Schedule a Conversation<span class="visually-hidden"> about the Investigation Readiness Intensive</span></a>
+                    <a class="btn btn--navy intensive__btn" data-reveal="fade" data-delay="3" href="contact-us/">Schedule a Conversation<span class="visually-hidden"> about the Investigation Readiness Intensive</span></a>
                 </div>
 
                 <div class="intensive__body">
@@ -522,7 +547,7 @@
                     <h2 class="about__title" id="about-title" data-split="words">Built by someone who has carried the caseload</h2>
                     <p class="about__text about__text--lead" data-reveal="fade" data-delay="2">By-the-Book was built from experience inside investigative units, where the job did not end when a report was submitted. There were parties waiting for answers, leaders needing to make decisions, and colleagues trying to keep an entire caseload moving. That perspective shapes how we investigate today.</p>
                     <p class="about__text" data-reveal="fade" data-delay="3">By-the-Book is led by Dr. Marquita M. Booker, Esq., a civil rights attorney and internal investigations leader with more than 15 years in the field. Across her career, she has conducted, led, or reviewed more than 2,000 protected-class investigations and trained more than 250 investigators. That experience shapes the way we approach each engagement.</p>
-                    <a class="about__link" data-reveal="fade" data-delay="4" href="about/">Read why we started</a>
+                    <a class="about__link" data-reveal="fade" data-delay="4" href="about-us/">Read why we started</a>
                 </div>
 
                 <figure class="about__figure" data-reveal="left">
@@ -804,7 +829,7 @@
             <div class="cta__inner container">
                 <h2 class="cta__title" id="cta-title" data-split="words">Tell us what's on your desk.</h2>
                 <p class="cta__lead" data-reveal="fade" data-delay="3">One difficult case. Months of overflow. A complaint too sensitive to keep inside. Start with the situation, not a package. We'll talk through the scope, the timing, and whether a retainer or a single-case engagement makes sense.</p>
-                <a class="btn btn--light cta__btn" data-reveal="up" data-delay="4" href="contact/">Schedule a Conversation</a>
+                <a class="btn btn--light cta__btn" data-reveal="up" data-delay="4" href="contact-us/">Schedule a Conversation</a>
             </div>
         </section>
 
@@ -844,8 +869,8 @@
             <nav class="site-footer__col" aria-label="Company" data-reveal="fade">
                 <h2 class="site-footer__heading">Company</h2>
                 <ul class="site-footer__list" role="list">
-                    <li><a class="site-footer__link" href="about/">About</a></li>
-                    <li><a class="site-footer__link" href="contact/">Contact</a></li>
+                    <li><a class="site-footer__link" href="about-us/">About</a></li>
+                    <li><a class="site-footer__link" href="contact-us/">Contact</a></li>
                 </ul>
             </nav>
 
